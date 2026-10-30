@@ -8,6 +8,59 @@
     content="width=device-width, initial-scale=1.0"
   />
 
+  <style>
+    #page-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: grid;
+      place-content: center;
+      gap: 18px;
+      background: #080f24;
+      color: #fff;
+      font: 500 16px "Barlow Semi Condensed", Arial, sans-serif;
+      text-align: center;
+      transition: opacity 250ms ease, visibility 250ms ease;
+    }
+
+    #page-loader::before {
+      width: 42px;
+      height: 42px;
+      margin: 0 auto;
+      border: 3px solid rgba(0, 184, 230, 0.25);
+      border-top-color: #00b8e6;
+      border-radius: 50%;
+      content: "";
+      animation: page-loader-spin 800ms linear infinite;
+    }
+
+    html.page-ready #page-loader {
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    @keyframes page-loader-spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #page-loader,
+      #page-loader::before {
+        animation: none;
+        transition: none;
+      }
+    }
+  </style>
+
+  <script>
+    window.addEventListener('load', () => {
+      document.documentElement.classList.add('page-ready');
+    }, { once: true });
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -25,6 +78,11 @@
 
 <body>
 
+  <div id="page-loader" role="status" aria-live="polite">
+     
+    
+  </div>
+
   <!-- =========================
        NAVEGACIÓN
   ========================== -->
@@ -39,11 +97,11 @@
 
       <nav class="nav-menu">
 
-        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#inicio">Inicio</a>
 
         <a href="#servicios">Servicios</a>
 
-        <a href="#aprende">Aprende con nosotros</a>
+        <a href="#aprende">Fundamentos y aplicaciones</a>
         <a href="#INDUSTRIAS">Industrias</a>
         <a href="#instalaciones">Instalaciones</a>
         <a href="#contacto">Contacto</a>
@@ -175,7 +233,7 @@
 
         <div class="services-grid">
 
-          <a href="/servicios/bobinado" class="service-card">
+          <a href="/servicios/bobinado" class="service-card" data-service-card="bobinado">
             <div class="service-icon">⚙</div>
             <span class="service-number">01</span>
             <h3>Bobinado</h3>
@@ -183,7 +241,7 @@
             <span class="service-link">Ver servicio →</span>
           </a>
 
-          <a href="/servicios/conversion" class="service-card">
+          <a href="/servicios/conversion" class="service-card" data-service-card="conversion">
             <div class="service-icon">ϟ</div>
             <span class="service-number">02</span>
             <h3>Conversión de motores</h3>
@@ -191,7 +249,7 @@
             <span class="service-link">Ver servicio →</span>
           </a>
 
-          <a href="/servicios/diagnostico" class="service-card">
+          <a href="/servicios/diagnostico" class="service-card" data-service-card="diagnostico">
             <div class="service-icon">🔎</div>
             <span class="service-number">03</span>
             <h3>Diagnóstico de fallas (Troubleshooting)</h3>
@@ -199,7 +257,7 @@
             <span class="service-link">Ver servicio →</span>
           </a>
 
-          <a href="/servicios/automatizacion" class="service-card">
+          <a href="/servicios/automatizacion" class="service-card" data-service-card="automatizacion">
             <div class="service-icon">🎛</div>
             <span class="service-number">04</span>
             <h3>Control y automatización de motores</h3>
@@ -207,7 +265,7 @@
             <span class="service-link">Ver servicio →</span>
           </a>
 
-          <a href="/servicios/mantenimiento" class="service-card">
+          <a href="/servicios/mantenimiento" class="service-card" data-service-card="mantenimiento">
             <div class="service-icon">〽</div>
             <span class="service-number">05</span>
             <h3>Mantenimiento preventivo</h3>
@@ -215,7 +273,7 @@
             <span class="service-link">Ver servicio →</span>
           </a>
 
-          <a href="/servicios/predictivo" class="service-card">
+          <a href="/servicios/predictivo" class="service-card" data-service-card="predictivo">
             <div class="service-icon">📊</div>
             <span class="service-number">06</span>
             <h3>Mantenimiento predictivo</h3>
@@ -223,7 +281,7 @@
             <span class="service-link">Ver servicio →</span>
           </a>
 
-          <a href="/servicios/transformadores" class="service-card">
+          <a href="/servicios/transformadores" class="service-card" data-service-card="transformadores">
             <div class="service-icon">▱</div>
             <span class="service-number">07</span>
             <h3>Bobinado y mantenimiento de transformadores de baja y media tensión</h3>
@@ -231,13 +289,13 @@
             <span class="service-link">Ver servicio →</span>
           </a>
 
-          <article class="service-card future-service-card">
+          <article class="service-card future-service-card" data-service-card="automatizacion">
             <div class="service-icon">⚡</div>
             <span class="future-service-label">Futuro servicio</span>
             <h3>Control eléctrico industrial</h3>
           </article>
 
-          <article class="service-card future-service-card">
+          <article class="service-card future-service-card" data-service-card="mantenimiento">
             <div class="service-icon">≋</div>
             <span class="future-service-label">Futuro servicio</span>
             <h3>Instalaciones eléctricas industriales</h3>
@@ -260,7 +318,7 @@
         <div class="section-header learn-header">
 
           <h2>
-            Aprende con nosotros
+            Fundamentos y aplicaciones
           </h2>
 
           <p>
@@ -397,8 +455,8 @@
                   Un motor trifásico puede presentar una falla
                   por diferentes causas, como sobrecarga, pérdida
                   de una fase, problemas de voltaje, fallas de
-                  aislamiento o condiciones de operación
-                  inadecuadas.
+                  aislamiento, condiciones de operación
+                  inadecuadas o falta de mantenimiento.
                 </p>
 
                 <span class="learn-return">
@@ -451,6 +509,9 @@
                   vibraciones excesivas, calentamiento o juego
                   mecánico. Una revisión oportuna puede ayudar
                   a evitar daños mayores en el motor.
+                  Se recomienda detener su funcionamiento y 
+                  realizar su diagnóstico para determinar si es 
+                  necesario reemplazar el rodamiento.
                 </p>
 
                 <span class="learn-return">
@@ -630,14 +691,14 @@
           <article class="client-sector">
             <div class="client-sector-media">
               <img
-                src="./src/assets/Indutrias/textil.png"
-                alt="Línea de maquinaria en una planta de producción textil"
+                src="./src/assets/Indutrias/automotriz.jpg"
+                alt="Diagnóstico electromecánico de un vehículo"
                 loading="lazy"
               >
             </div>
             <div class="client-sector-copy">
-              <h3>Industria Textil</h3>
-              <p>Soluciones para motores y equipos electromecánicos empleados en procesos de producción textil.</p>
+              <h3>Industria Automotriz</h3>
+              <p>Mantenimiento y soluciones electromecánicas para maquinaria y procesos de la industria automotriz.</p>
             </div>
           </article>
 
@@ -652,6 +713,20 @@
             <div class="client-sector-copy">
               <h3>Ayuntamientos Municipales</h3>
               <p>Atención a equipos electromecánicos utilizados en infraestructura y servicios municipales.</p>
+            </div>
+          </article>
+
+          <article class="client-sector">
+            <div class="client-sector-media">
+              <img
+                src="./src/assets/Indutrias/textil.png"
+                alt="Línea de maquinaria en una planta de producción textil"
+                loading="lazy"
+              >
+            </div>
+            <div class="client-sector-copy">
+              <h3>Industria Textil</h3>
+              <p>Soluciones para motores y equipos electromecánicos empleados en procesos de producción textil.</p>
             </div>
           </article>
 

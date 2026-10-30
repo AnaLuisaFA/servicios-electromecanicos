@@ -1,19 +1,23 @@
 import bobinadoImage1 from "../assets/Servicios/Bobinado/1.png";
 import bobinadoImage2 from "../assets/Servicios/Bobinado/2.jpg";
 import bobinadoImage3 from "../assets/Servicios/Bobinado/3.jpg";
+import bobinadoMant1 from"../assets/Servicios/Conversion de motores/1.jpg";
 import automatizacionImage from "../assets/Servicios/Control y automatización de motores/1.jpeg";
+import automatizacionImage2 from "../assets/Servicios/Control y automatización de motores/2.jpeg";
 import mantenimientoPreventivoImage1 from "../assets/Servicios/Mantenimiento preventivo/1.avif";
 import mantenimientoPreventivoImage2 from "../assets/Servicios/Mantenimiento preventivo/2.jfif";
 import mantenimientoPreventivoImage3 from "../assets/Servicios/Mantenimiento preventivo/3.webp";
 import mantenimientoPredictivoImage from "../assets/Servicios/Mantenimiento predictivo/1.png";
 import transformadoresImage1 from "../assets/Servicios/Bobinado y mantenimiento de transformadores/1.png";
 import transformadoresImage2 from "../assets/Servicios/Bobinado y mantenimiento de transformadores/2.jpeg";
-
+import TroubleshootingImage from "../assets/Servicios/Troubleshoting/1.png";
 export const services = {
   bobinado: {
 
     title:
       "Bobinado",
+
+    cardImage: bobinadoImage1,
 
     shortDescription:
       "  ",
@@ -44,6 +48,8 @@ export const services = {
     title:
       "Conversión de motores",
 
+    cardImage: bobinadoMant1,
+
     shortDescription:
       " ",
 
@@ -55,26 +61,18 @@ export const services = {
       "Conversión de tensión y configuración de devanados para operación en alta o baja tensión",
       "Reconfiguración de conexiones de devanados",
       "Rediseño de devanados para aplicaciones de mayor demanda",
-      "Cálculo y diseño de devanados para la restauración de las condiciones eléctricas originales del motor",
-      "Evaluación del motor",
-      "Desmontaje y limpieza de componentes",
-      "Retiro de devanados dañados",
-      "Cálculo y diseño de devanados",
-      "Fabricación e instalación de devanados",
-      "Reemplazo de sistemas de aislamientos",
-      "Reemplazo de rodamientos",
-      "Aplicación de pintura exterior",
-      "Pruebas eléctricas",
-      "Puesta en marcha y verificación de operación"
+      "Cálculo y diseño de devanados para la restauración de las condiciones eléctricas originales del motor"
     ],
 
-    images: []
+    images: [bobinadoMant1]
 
   },
   diagnostico: {
 
     title:
       "Diagnóstico de fallas (Troubleshooting)",
+
+    cardImage: TroubleshootingImage,
 
     shortDescription:
       "  ",
@@ -89,13 +87,15 @@ export const services = {
       "Identificación de causas de falla"
     ],
 
-    images: []
+    images: [TroubleshootingImage]
 
   },
   automatizacion: {
 
     title:
       "Control y automatización de motores",
+
+    cardImage: automatizacionImage,
 
     shortDescription:
       "  ",
@@ -128,13 +128,15 @@ export const services = {
       "Documentación técnica del proyecto"
     ],
 
-    images: [automatizacionImage]
+    images: [automatizacionImage, automatizacionImage2]
 
   },
   mantenimiento: {
 
     title:
       "Mantenimiento preventivo",
+
+    cardImage: mantenimientoPreventivoImage1,
 
     shortDescription:
       "  ",
@@ -165,6 +167,8 @@ export const services = {
 
     title:
       "Mantenimiento predictivo",
+
+    cardImage: mantenimientoPredictivoImage,
 
     shortDescription:
       "  ",
@@ -198,6 +202,8 @@ export const services = {
 
     title:
       "Bobinado y mantenimiento de transformadores de baja y media tensión",
+
+    cardImage: transformadoresImage1,
 
     shortDescription:
       "Servicio especializado de diagnóstico, mantenimiento y restauración de transformadores de baja y media tensión.",

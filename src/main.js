@@ -18,27 +18,25 @@ const path = window.location.pathname;
 
 if (path.startsWith('/servicios/')) {
   renderServicePage();
+  document.querySelectorAll('.navbar a[href^="#"]').forEach(link => {
+    link.href = `/${link.getAttribute('href')}`;
+  });
+}
+
+function initServiceCardImages() {
+  document.querySelectorAll('[data-service-card]').forEach(card => {
+    const image = services[card.dataset.serviceCard]?.cardImage;
+
+    if (image) {
+      card.style.setProperty('--service-card-image', `url("${image}")`);
+    }
+  });
 }
 
 
 function renderServicePage() {
 
   const path = window.location.pathname;
-
-  const logoLink = document.querySelector('.navbar .logo');
-  if (logoLink) {
-    logoLink.href = '/#inicio';
-  }
-
-  const navLinks = document.querySelectorAll('.nav-menu a[href^="#"]');
-  navLinks.forEach(link => {
-    link.href = `/${link.getAttribute('href')}`;
-    link.removeAttribute('aria-current');
-  });
-
-  document
-    .querySelector('.nav-menu a[href="/#servicios"]')
-    ?.setAttribute('aria-current', 'location');
 
   const slug = path
     .split('/servicios/')[1]
@@ -96,27 +94,12 @@ function renderServicePage() {
               ${service.description}
             </p>
 
-            ${
-              service.descriptionItems?.length
-                ? `
-                  ${service.descriptionItemsTitle
-                    ? `<h3 class="service-detail-description-list-title">${service.descriptionItemsTitle}</h3>`
-                    : ''}
-                  <ul class="service-detail-description-list">
-                    ${service.descriptionItems
-                      .map(item => `<li>${item}</li>`)
-                      .join('')}
-                  </ul>
-                `
-                : ''
-            }
-
           </div>
 
           <div class="service-detail-activities">
 
             <h2>
-              Trabajos que realizamos
+              Alcance del servicio:
             </h2>
 
             <ul>
@@ -180,65 +163,6 @@ function renderServicePage() {
     </section>
 
   `;
-}
-
-function initSectionNavigation() {
-  const navLinks = [...document.querySelectorAll('.nav-menu a[href^="#"]')];
-  const sections = navLinks
-    .map(link => document.getElementById(link.hash.slice(1)))
-    .filter(section => section instanceof HTMLElement);
-
-  if (!navLinks.length || !sections.length) {
-    return;
-  }
-
-  let updateScheduled = false;
-
-  const updateActiveSection = () => {
-    updateScheduled = false;
-
-    const navbar = document.querySelector('.navbar');
-    const readingPosition = window.scrollY + (navbar?.offsetHeight ?? 0) + 1;
-    let activeSection = sections[0];
-
-    sections.forEach(section => {
-      if (section.getBoundingClientRect().top + window.scrollY <= readingPosition) {
-        activeSection = section;
-      }
-    });
-
-    const lastSection = sections[sections.length - 1];
-    const lastSectionBounds = lastSection.getBoundingClientRect();
-    const isAtPageBottom =
-      window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
-
-    if (
-      isAtPageBottom &&
-      lastSectionBounds.top < window.innerHeight &&
-      lastSectionBounds.bottom > (navbar?.offsetHeight ?? 0)
-    ) {
-      activeSection = lastSection;
-    }
-
-    navLinks.forEach(link => {
-      if (link.hash === `#${activeSection.id}`) {
-        link.setAttribute('aria-current', 'location');
-      } else {
-        link.removeAttribute('aria-current');
-      }
-    });
-  };
-
-  const scheduleUpdate = () => {
-    if (!updateScheduled) {
-      updateScheduled = true;
-      window.requestAnimationFrame(updateActiveSection);
-    }
-  };
-
-  window.addEventListener('scroll', scheduleUpdate, { passive: true });
-  window.addEventListener('resize', scheduleUpdate);
-  updateActiveSection();
 }
 
 function initSectionReveal() {
@@ -333,7 +257,7 @@ L.Icon.Default.mergeOptions({
     shadowUrl: markerShadow
 });
 initWorkshopMap();
-initSectionNavigation();
+initServiceCardImages();
 initSectionReveal();
 
 // =========================================
