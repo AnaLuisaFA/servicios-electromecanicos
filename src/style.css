@@ -1128,7 +1128,6 @@ main > section[id] {
   margin-bottom: 80px;
 }
 
-
 .service-detail-description,
 .service-detail-activities {
   padding: 35px;
@@ -1156,6 +1155,39 @@ main > section[id] {
   line-height: 1.8;
 }
 
+.service-detail-description-items-title {
+  margin-top: 30px;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.service-detail-description-items {
+  list-style: none;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.service-detail-description-items li {
+  position: relative;
+
+  padding-left: 25px;
+
+  color: var(--text-secondary);
+}
+
+.service-detail-description-items li::before {
+  content: "•";
+
+  position: absolute;
+
+  left: 0;
+
+  color: var(--primary);
+}
 
 .service-detail-activities ul {
   list-style: none;

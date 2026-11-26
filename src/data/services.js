@@ -26,8 +26,10 @@ export const services = {
       "Restauración de devanados a las condiciones originales.",
 
     activities: [
+      "Evaluación del motor",
       "Desmontaje y limpieza de componentes",
       "Retiro de devanados dañados",
+      "Cálculo y diseño de devanados",
       "Fabricación e instalación de devanados",
       "Reemplazo de aislamientos",
       "Reemplazo de rodamientos",
@@ -56,12 +58,28 @@ export const services = {
     description:
       "Conversión y rediseño de devanados para adaptar motores a las condiciones eléctricas y requerimientos operativos de cada aplicación industrial.",
 
+    descriptionItemsTitle:
+      "Soluciones de conversión:",
+
+    descriptionItems: [
+      "Conversión de motores trifásicos a monofásicos.",
+      "Conversión de tensión y configuración de devanados para operación en alta o baja tensión.",
+      "Reconfiguración de conexiones de devanados.",
+      "Rediseño de devanados para aplicaciones de mayor demanda.",
+      "Cálculo y diseño de devanados para la restauración de las condiciones eléctricas originales del motor."
+    ],
+
     activities: [
-      "Conversión de motores trifásicos a monofásicos",
-      "Conversión de tensión y configuración de devanados para operación en alta o baja tensión",
-      "Reconfiguración de conexiones de devanados",
-      "Rediseño de devanados para aplicaciones de mayor demanda",
-      "Cálculo y diseño de devanados para la restauración de las condiciones eléctricas originales del motor"
+      "Evaluación del motor.",
+      "Desmontaje y limpieza de componentes.",
+      "Retiro de devanados dañados.",
+      "Cálculo y diseño de devanados.",
+      "Fabricación e instalación de devanados.",
+      "Reemplazo de sistemas de aislamiento.",
+      "Reemplazo de rodamientos.",
+      "Aplicación de pintura exterior.",
+      "Pruebas eléctricas.",
+      "Puesta en marcha y verificación de operación."
     ],
 
     images: [bobinadoMant1]
@@ -102,30 +120,33 @@ export const services = {
     description:
       "Diseñamos e implementamos soluciones de control y automatización de motores para optimizar sus condiciones de arranque, operación y protección.",
 
+    descriptionItemsTitle:
+      "Soluciones de control y automatización:",
+
     descriptionItems: [
-      "Variadores de frecuencia (VFD)",
-      "Arrancadores suaves (Softstarter)",
-      "Arranque estrella delta",
-      "Arranque con autotransformador",
-      "Arranque reversible",
-      "Sistemas de protección de motores",
-      "Tableros de control y fuerza",
-      "Automatización por PLC"
+      "Variadores de frecuencia (VFD).",
+      "Arrancadores suaves (Softstarter).",
+      "Arranque estrella delta.",
+      "Arranque con autotransformador.",
+      "Arranque reversible.",
+      "Sistemas de protección de motores.",
+      "Tableros de control y fuerza.",
+      "Automatización por PLC."
     ],
 
     activities: [
 
-      "Evaluación de las condiciones de operación y requerimientos de la aplicación",
-      "Dimensionamiento y selección de equipos de control, protección y maniobra",
-      "Diseño de circuitos de fuerza y control",
-      "Elaboración de diagramas eléctricos",
-      "Configuración y programación de equipos de control",
-      "Fabricación e integración de tableros eléctricos",
-      "Instalación y conexión de componentes",
-      "Pruebas eléctricas y funcionales",
-      "Puesta en marcha y ajuste de parámetros",
-      "Verificación de operación y funcionamiento del sistema",
-      "Documentación técnica del proyecto"
+      "Evaluación de las condiciones de operación y requerimientos de la aplicación.",
+      "Dimensionamiento y selección de equipos de control, protección y maniobra.",
+      "Diseño de circuitos de fuerza y control.",
+      "Elaboración de diagramas eléctricos.",
+      "Configuración y programación de equipos de control.",
+      "Fabricación e integración de tableros eléctricos.",
+      "Instalación y conexión de componentes.",
+      "Pruebas eléctricas y funcionales.",
+      "Puesta en marcha y ajuste de parámetros.",
+      "Verificación de operación y funcionamiento del sistema.",
+      "Documentación técnica del proyecto."
     ],
 
     images: [automatizacionImage, automatizacionImage2]

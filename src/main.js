@@ -94,6 +94,20 @@ function renderServicePage() {
               ${service.description}
             </p>
 
+            ${service.descriptionItemsTitle
+              ? `
+                <h3 class="service-detail-description-items-title">
+                  ${service.descriptionItemsTitle}
+                </h3>
+
+                <ul class="service-detail-description-items">
+                  ${service.descriptionItems
+                    .map(item => `<li>${item}</li>`)
+                    .join('')}
+                </ul>
+              `
+              : ''}
+
           </div>
 
           <div class="service-detail-activities">
