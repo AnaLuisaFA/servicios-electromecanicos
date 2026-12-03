@@ -529,10 +529,6 @@ main > section[id] {
 
   margin-bottom: 22px;
 
-  border: 1px solid var(--primary);
-
-  border-radius: 5px;
-
   color: var(--primary);
 
   font-size: 20px;
@@ -2469,12 +2465,6 @@ main > section[id] {
   height: 50px;
 
   margin-bottom: 22px;
-
-  border: 1px solid #00c2ff;
-
-  border-radius: 8px;
-
-  background: rgba(4, 16, 38, 0.75);
 
   font-size: 24px;
 

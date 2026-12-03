@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <g fill="none" stroke="#16C7F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Electrical schematic: breaker, contactor, overload and motor -->
+<path d="M12 8v9M12 28v8M12 46v10"/>
+<rect x="7" y="17" width="10" height="11" rx="1"/>
+<path d="m9 25 6-5M12 36v4"/>
+<rect x="7" y="40" width="10" height="6" rx="1"/>
+<path d="M17 23h12v-8h8v8h8v-8h8v8h3v21H43"/>
+<circle cx="32" cy="43" r="10"/>
+<path d="M32 33v20M22 43h20"/>
+<path d="M29 13h8M33 9v8"/>
+  </g>
+</svg>

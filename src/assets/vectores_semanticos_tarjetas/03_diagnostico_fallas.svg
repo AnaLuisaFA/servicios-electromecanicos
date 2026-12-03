@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <g fill="none" stroke="#16C7F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Magnifier inspecting a faulty waveform -->
+<circle cx="26" cy="25" r="15"/>
+<path d="m37 36 15 15"/>
+<path d="M15 26h5l3-7 5 13 4-8h5"/>
+<path d="M45 9h10M50 4v10"/>
+  </g>
+</svg>

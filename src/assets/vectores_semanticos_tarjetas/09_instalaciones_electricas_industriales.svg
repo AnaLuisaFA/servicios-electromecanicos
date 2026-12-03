@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <g fill="none" stroke="#16C7F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Industrial cable route, conduit, junction box and distribution -->
+<path d="M8 15h20v12h13v-9h15"/>
+<path d="M8 15v34h17"/>
+<rect x="25" y="39" width="18" height="16" rx="2"/>
+<path d="M30 44h8M30 49h8"/>
+<path d="M48 18v12h8v10"/>
+<path d="M52 40h8M56 36v8"/>
+<path d="m44 8 6 0-4 8h6l-9 12 3-9h-6z"/>
+  </g>
+</svg>

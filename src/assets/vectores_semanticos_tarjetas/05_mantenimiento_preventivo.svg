@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <g fill="none" stroke="#16C7F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Maintenance checklist with wrench -->
+<rect x="8" y="8" width="29" height="47" rx="3"/>
+<path d="M15 19l3 3 5-6M15 31l3 3 5-6M15 43h10"/>
+<path d="M47 14a10 10 0 0 0 11 13L43 42l-7-7 15-15a10 10 0 0 0-4-6Z"/>
+<path d="m36 35-5 5 7 7 5-5"/>
+  </g>
+</svg>

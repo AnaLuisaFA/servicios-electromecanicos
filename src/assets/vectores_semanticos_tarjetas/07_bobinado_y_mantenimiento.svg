@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <g fill="none" stroke="#16C7F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Stator coil plus maintenance tool -->
+<circle cx="26" cy="31" r="19"/>
+<circle cx="26" cy="31" r="9"/>
+<path d="M14 17c4 2 5 5 5 9v10c0 4-1 7-5 9M38 17c-4 2-5 5-5 9v10c0 4 1 7 5 9"/>
+<path d="M45 11a8 8 0 0 0 8 10L43 31l-6-6 10-10a8 8 0 0 0-2-4Z"/>
+<path d="m39 29 14 14M48 38l-5 5"/>
+  </g>
+</svg>
